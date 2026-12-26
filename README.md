@@ -1,36 +1,42 @@
-
 <div align="center">
   <samp>
     <h1>Make Life Easier<img src="gif (3).gif" width=50px height=50px>|Look through Lens<img src="Camera Click Sticker.gif" width=45px height=45px>|Entertain by GAMES<img src="Video Game Playstation Sticker.gif" width=45px height=45px></h1>
   </samp>
-</p>
+</div>
 
 <div align="center">
   <samp>
     <h2>Hi <img src="gretings.png" width=80 height=80> I'm Daiyan Rahman</h2>
 
   </samp>
+</div>
+
+<h3 align="center">Frontend Developer • Love to play GAMEAS • Photographer • UI/UX</h3>
+
+<p align="center">
+ <img src="BIGGIF.gif" alt="Coding Rules" style="border: 2px solid #3b82f6; border-radius: 6px; width: 100%; max-width: 180px;" />
 </p>
 
-### Frontend Developer • Love to play GAMEAS • Photographer • UI/UX 
-
- <img src="BIGGIF.gif" alt="Coding Rules" style="border: 2px solid #3b82f6; border-radius: 6px; width: 100%; max-width: 180px;" />
-
-*Currently coding modern user experiences and engineering electronics projects ✨*
-*Still learn the Languages mentined  ✨*
-
-
-## <img src="Space Flying Sticker by Hobbykokken.gif" width=50px height=50px> About Me <img src="repeat.gif" width=50px height=50px>
 <div align="left">
+
+_Currently coding modern user experiences and engineering electronics projects ✨_
+_Still learn the Languages mentined ✨_
+
+</div>
+
+<h2 align="center"><img src="Space Flying Sticker by Hobbykokken.gif" width=50px height=50px> About Me <img src="repeat.gif" width=50px height=50px></h2>
+
+<div align="left">
+
 - 🌐 Frontend Developer: Crafting clean, responsive, and user-friendly web experiences.
 - 🎮 Gamer: Passionate about exploring immersive games and virtual worlds.
 - 📸 Photographer: Capturing moments through the lens with Daiyan Studio.
 - 🎨 UI/UX Enthusiast: Designing intuitive, aesthetic, and user-centered interfaces.
 - 🎯 Goal: I love combining software, hardware, and photography to bring creative ideas to life.
-</div>
+
 </div>
 
-### <img src="Home Revitalize Sticker by rtsiliconvalley.gif" width=30px height=30px> Tech Stack & Tools
+<h3 align="center"><img src="Home Revitalize Sticker by rtsiliconvalley.gif" width=30px height=30px> Tech Stack & Tools</h3>
 
 ![](https://img.shields.io/badge/Arduino_Uno-Hardware-00979D?style=for-the-badge&logo=arduino&logoColor=cyan)
 ![](https://img.shields.io/badge/Python_3.x-Programming-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
@@ -49,7 +55,7 @@
 
 ---
 
-### 🎨 Creative & Showcase
+<h3 align="center">🎨 Creative & Showcase</h3>
 
 <table align="center" width="100%">
   <tr>
@@ -63,21 +69,22 @@
 </table>
 
 ---
-<div align="left">
- <h1><img src="Safety Attention Sticker by aquaplus.gif" width="40px" height="40px" style="vertical-align: middle;"> Featured Projects & Engineering Showcase</h1>
-</div>
+
+<h1 align="center"><img src="Safety Attention Sticker by aquaplus.gif" width="40px" height="40px" style="vertical-align: middle;"> Featured Projects & Engineering Showcase</h1>
 
 ---
 
-### 💻 DSAhub – Dynamic DSA Practice & Execution Platform
+<h3 align="center">💻 DSAhub – Dynamic DSA Practice & Execution Platform</h3>
+
 > **A zero-dependency, client-side algorithmic learning platform featuring 30+ interactive challenges, multi-language sandbox execution, real-time code tools, and peer community discussion.**
 
 [![Repository](https://img.shields.io/badge/GitHub-DSA__HUB-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/DSA_HUB)
 [![Type](https://img.shields.io/badge/Type-Production--Ready%20Web%20App-2563eb?style=flat-square)]()
 [![Architecture](https://img.shields.io/badge/Architecture-100%25%20Client--Side-10b981?style=flat-square)]()
-[![Code Execution](https://img.shields.io/badge/Code%20Runner-Piston%20API%20(15+%20Langs)-f59e0b?style=flat-square)]()
+[![Code Execution](<https://img.shields.io/badge/Code%20Runner-Piston%20API%20(15+%20Langs)-f59e0b?style=flat-square>)]()
 
-#### 🚀 Key Highlights & What I Built
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
 - **Dynamic Algorithmic Question Bank:** Curated 30+ comprehensive Data Structures & Algorithms problems organized across core topics (Arrays, Strings, Trees, Dynamic Programming, Graphs) with instant multi-facet search, difficulty filters, and custom sorting.
 - **Integrated Multi-Language Code Runner:** Built an in-browser code editor and runner powered by the **Piston API**, supporting compilation and execution across 15+ programming languages with syntax highlighting, live line counting, automatic formatting, download, and snippet sharing.
 - **Client-Side Auth & Gamified Progress:** Developed a zero-backend authentication workflow with validation; utilizes `localStorage` for state persistence to track solved challenges, maintain daily streaks, manage problem bookmarks, and award profile badges.
@@ -104,11 +111,13 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 # Double-click or open 'update-06-LOGIN.html' in Google Chrome, Edge, or Firefox.
 # No node_modules, webpack, or external web servers required!
 ```
+
 </details>
 
 ---
 
-### 🏏 Cricket Match Simulator (C) – 50-Overs ODI Simulation Engine
+<h3 align="center">🏏 Cricket Match Simulator (C) – 50-Overs ODI Simulation Engine</h3>
+
 > **A high-fidelity console-based 50-over cricket simulation engine with dynamic batting lineups, stochastic event distribution, real-time live match telemetry, and automated scorecard export.**
 
 [![Repository](https://img.shields.io/badge/GitHub-Cricket--Game-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Cricket-Game)
@@ -116,10 +125,12 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 [![Language](https://img.shields.io/badge/Language-C99%20Standard-A8B9CC?style=flat-square&logo=c&logoColor=white)]()
 [![Logic](https://img.shields.io/badge/Logic-Stochastic%20Probability-8b5cf6?style=flat-square)]()
 
-#### 🏆 Academic Recognition
+<h4 align="center">🏆 Academic Recognition</h4>
+
 - **A-Grade Academic Project:** Commended for advanced procedural programming, algorithmic state management, pointer-based data modeling, and robust file I/O streaming.
 
-#### 🚀 Key Highlights & What I Built
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
 - **Realistic Innings & Batting Order State Machine:** Models an entire 50-over (up to 300 deliveries) innings or 10-wicket threshold; dynamically handles striker/non-striker rotations, partnerships, and automatic batsman substitutions upon dismissal.
 - **Probabilistic Event Distribution Engine:** Uses mathematical randomization logic to simulate authentic match dynamics: dot balls, singles, doubles, boundaries (4s & 6s), bowling extras (wides/no-balls), and 5 distinct dismissal types (Bowled, Caught, LBW, Run Out, Stumped).
 - **Live Match Telemetry & Statistics:** Continuously recalculates strike rates, balls faced, boundary counts, team run rate, and active bowler figures delivery-by-delivery in real time.
@@ -147,6 +158,7 @@ gcc PROJECT.c -o cricket_simulator
 # 3. Run the simulator
 ./cricket_simulator
 ```
+
 </details>
 
 <details>
@@ -154,7 +166,7 @@ gcc PROJECT.c -o cricket_simulator
 
 ```text
 ================================================================================
-                         50-OVERS ODI MATCH SCORECARD                           
+                         50-OVERS ODI MATCH SCORECARD
 ================================================================================
 Team: Bangladesh
 Total: 268/7 in 50.0 overs (RR: 5.36)
@@ -172,22 +184,26 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 --------------------------------------------------------------------------------
 [✓] Match summary successfully saved to 'scorecard.txt'.
 ```
+
 </details>
 
 ---
 
-### 🤖 Smart Agribot – IoT & Microcontroller-Based Precision Agriculture Rover
+<h3 align="center">🤖 Smart Agribot – IoT & Microcontroller-Based Precision Agriculture Rover</h3>
+
 > **An autonomous Arduino Nano-driven agricultural field rover engineered to mechanize 4 fundamental farming operations—seed sowing, pesticide spraying, weed cutting, and field navigation—via wireless Bluetooth telemetry.**
 
 [![Repository](https://img.shields.io/badge/GitHub-EEE--Project-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/EEE-project)
-[![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20(EEE%202124)-ffd700?style=flat-square&logo=award&logoColor=black)]()
+[![Award](<https://img.shields.io/badge/Award-Top%20Academic%20Project%20(EEE%202124)-ffd700?style=flat-square&logo=award&logoColor=black>)]()
 [![Hardware](https://img.shields.io/badge/Hardware-Arduino%20Nano-00979D?style=flat-square&logo=arduino&logoColor=white)]()
 [![Connectivity](https://img.shields.io/badge/Wireless-Bluetooth%20HC--05-0078D4?style=flat-square&logo=bluetooth&logoColor=white)]()
 
-#### 🏆 Academic Recognition
+<h4 align="center">🏆 Academic Recognition</h4>
+
 - **Top-Performing Project – Electronics Laboratory (EEE 2124):** Selected as a standout hardware-software capstone across the entire batch for excellence in embedded systems architecture, circuit schematics, and multi-actuator robotics.
 
-#### 🚀 Key Highlights & What I Built
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
 - **High-Torque 4WD Robotic Chassis:** Designed and constructed an all-terrain 4-wheel drive rover powered by 4 geared DC motors and an L298N dual H-bridge motor driver, providing robust forward, reverse, and differential steering across uneven field terrain.
 - **Servo-Actuated Precision Seed Sowing:** Engineered a calibrated seed dispensing mechanism driven by a high-precision micro-servo motor, ensuring accurate angular discharge for uniform seed spacing and soil depth.
 - **Relay-Isolated Pesticide Spraying Unit:** Integrated a 5V DC high-pressure mini pump routed through a dual-channel optocoupled relay module to deliver uniform liquid pesticide and fertilizer misting over crop beds.
@@ -215,62 +231,26 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 4. Verify pin configurations (L298N IN1-IN4, Servo signal, Relay IN1-IN2, HC-05 RX/TX).
 5. Compile and upload firmware. Pair via mobile Bluetooth app to operate rover.
 ```
+
 </details>
 
 ---
 
-### 🚍 UIU Go! – Smart Campus Bus Tracking & Transit Management System
-> **A GPS-enabled transit tracking and campus mobility platform engineered for United International University, unifying live bus telematics, dynamic route mapping, predictive delay notifications, and administrative fleet analytics.**
+<h3 align="center">🏠 Tenant Management System (TMS) – Integrated Property & Rental Platform</h3>
 
-[![Repository](https://img.shields.io/badge/GitHub-UIU--BUS--TRACKING-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/UIU-BUS-TRACKING)
-[![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20(SAD)-ffd700?style=flat-square&logo=award&logoColor=black)]()
-[![Mapping](https://img.shields.io/badge/API-Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white)]()
-[![Design](https://img.shields.io/badge/UI%2FUX-Figma%20Prototypes-F24E1E?style=flat-square&logo=figma&logoColor=white)]()
-
-#### 🏆 Academic Recognition
-- **Top Academic Project – System Analysis & Design (SAD):** Honored for end-to-end Software Requirements Specification (SRS), comprehensive UML architectural diagrams, user-centric interface design, and real-world campus transit problem-solving.
-
-#### 🚀 Key Highlights & What I Built
-- **Real-Time Bus Tracking & Geospatial Mapping:** Built live location tracking flows integrated with Google Maps JavaScript API, showing dynamic bus movement, route waypoints, pickup stops, and precise student arrival ETAs.
-- **Dual-Role Driver & Administrator Dashboards:** Designed distinct control panels—an intuitive driver interface for one-tap GPS location broadcasting, and an admin console for fleet dispatch, schedule updates, and live route status.
-- **Predictive Delay & Notification Dispatcher:** Developed an automated notification engine that alerts commuters to traffic bottlenecks, route diversions, weather hold-ups, and timetable changes in real time.
-- **Responsive Mobile-First UI/UX:** Designed and tested high-fidelity interactive prototypes in Figma for both mobile web and desktop devices, optimizing for student commute ergonomics.
-- **Transit Telematics & Ridership Analytics:** Integrated Chart.js data visualization tools to monitor commuter volume, peak-hour bottlenecks, and route efficiency patterns.
-- **Scalable Enterprise Architecture & UML Modeling:** Authored complete architectural specifications including Context Diagrams, Use-Case Specifications, Activity Diagrams, Data Flow Diagrams (DFD Level 0-2), Class Hierarchies, and CRC Cards.
-
-<details>
-<summary>🛠️ <b>Tech Stack & Design Tools</b></summary>
-
-- **UI/UX & Prototyping:** Figma (Interactive Wireframes, Components, User Journey Maps)
-- **APIs & Visualization:** Google Maps JavaScript API, Chart.js Data Visualization
-- **Systems Engineering:** UML Diagrams (Use-Case, DFD Level 0-2, Activity, Class, CRC), SRS Documentation (IEEE 830 Standard)
-- **Frontend Concepts:** Responsive Layouts, Geolocation API, Event-Driven Notification Workflows
-</details>
-
-<details>
-<summary>▶️ <b>Project Assets & Specification Access</b></summary>
-
-```text
-Repository: https://github.com/DAiyan582/UIU-BUS-TRACKING
-Explore complete Figma design prototypes, UML system architecture diagrams, 
-and IEEE-standard SRS documentation in the repository repository assets.
-```
-</details>
-
----
-
-### 🏠 Tenant Management System (TMS) – Integrated Property & Rental Platform
 > **A centralized property and rental management platform streamlining tenant onboarding, automated rent tracking, maintenance ticketing, and financial dashboards, engineered using Agile (Scrum) methodologies.**
 
 [![Documentation](https://img.shields.io/badge/Documentation-SRS%20%26%20Report-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
 [![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)]()
-[![Methodology](https://img.shields.io/badge/Methodology-Agile%20(Scrum)-0052CC?style=flat-square&logo=jira&logoColor=white)]()
+[![Methodology](<https://img.shields.io/badge/Methodology-Agile%20(Scrum)-0052CC?style=flat-square&logo=jira&logoColor=white>)]()
 [![Framework](https://img.shields.io/badge/SDLC-CMMI%20%26%20IEEE%20Standard-4338ca?style=flat-square)]()
 
-#### 🏆 Academic Recognition
+<h4 align="center">🏆 Academic Recognition</h4>
+
 - **Top Academic Project – Project Management & Software Engineering:** Commended for exemplary Software Engineering planning, rigorous requirements specification (SRS), quantitative estimation models (COCOMO II, FPA), and end-to-end Risk Management.
 
-#### 🚀 Key Highlights & What I Built
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
 - **End-to-End Tenant & Lease Lifecycle:** Engineered comprehensive workflows for digital tenant onboarding, automated background checks, electronic lease contract generation, and centralized tenant profile management.
 - **Automated Financial Tracking & Invoicing:** Designed an automated payment tracking engine featuring scheduled rent reminders, digital ledger balancing, late-fee calculation, and owner payout reporting.
 - **Maintenance Request Ticketing Pipeline:** Modeled an issue ticketing system from tenant issue submission, severity assessment, contractor assignment, and real-time status notifications to resolution sign-off.
@@ -302,38 +282,45 @@ Repository & Report: https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main
 Review the complete project management report including IEEE SRS specifications,
 WBS hierarchies, COCOMO calculation spreadsheets, and system architecture blueprints.
 ```
+
 </details>
 
 ---
 
-### 📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense
+<h3 align="center">📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense</h3>
+
 > **A production-ready cybersecurity solution leveraging a dual-input hybrid deep learning architecture (1D-CNN + TF-IDF) to detect SMS phishing and spam across English and Bangla datasets with 93.17% accuracy, backed by a real-time Flask web detector and automated bulk batch analysis.**
 
 [![Repository](https://img.shields.io/badge/GitHub-Computer--Security-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Computer-Security)
 [![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)]()
 [![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)]()
-[![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20(ML%2FDL)-ffd700?style=flat-square&logo=award&logoColor=black)]()
+[![Award](<https://img.shields.io/badge/Award-Top%20Academic%20Project%20(ML%2FDL)-ffd700?style=flat-square&logo=award&logoColor=black>)]()
 [![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)]()
 
-#### 🏆 Academic Recognition
+<h4 align="center">🏆 Academic Recognition</h4>
+
 - **Top Academic Project – Machine Learning & Deep Learning:** Recognized for outstanding hybrid neural network design, cross-lingual dataset curation (English + Bangla), and end-to-end production pipeline achieving **93.17% Accuracy** and **92.19% F1-Score**.
 
-#### 🧠 1. Model Architecture & Dual-Input Engineering
+<h4 align="center">🧠 1. Model Architecture & Dual-Input Engineering</h4>
+
 - **Hybrid Neural Network Architecture:** Built using TensorFlow/Keras Functional API; combines a 1D Convolutional Neural Network (CNN for extracting sequential semantic patterns and local n-gram text dependencies) with a dense TF-IDF branch (capturing global lexical frequency distributions).
 - **Dual-Branch Feature Fusion:** Merged CNN-processed sequence embeddings with dense TF-IDF vectors into a shared dense classification head, drastically minimizing false alarms on ambiguous texts.
 - **End-to-End Model Lifecycle:** Managed dataset curation, hyperparameter optimization, dropout regularization, model checkpointing, and serialization (`.h5` weights and `pickle` vectorizer binaries).
 
-#### 📊 2. Multilingual Data Preprocessing & Pipeline
+<h4 align="center">📊 2. Multilingual Data Preprocessing & Pipeline</h4>
+
 - **Cross-Lingual Corpus (5,679 Messages):** Unified 6 disparate English and Bangla SMS datasets into a single balanced benchmark corpus to counter regional phishing vectors.
 - **Automated Text Sanitization:** Engineered regex cleaning pipelines to normalize Unicode characters, strip noise, handle punctuation, and sanitize language-specific scripts for both CNN tokenization and TF-IDF extraction.
 - **Sequence Padding & Tokenization:** Standardized input sequences with Keras `Tokenizer` and `pad_sequences` to ensure zero data leakage across train/validation/test splits.
 
-#### 💻 3. Real-Time Application & Deployment
+<h4 align="center">💻 3. Real-Time Application & Deployment</h4>
+
 - **Interactive Web Detector:** Developed a modern, responsive HTML5/JS interface connected to a Flask REST API, allowing users to input SMS text and receive instant SPAM/LEGITIMATE classifications with confidence percentages.
 - **High-Throughput Batch Processing:** Engineered Python batch processing scripts capable of evaluating bulk CSV/Excel files (150+ messages per run), generating color-coded HTML reports and exportable CSVs with summary statistics (spam rate, distribution breakdown).
 - **Low-Latency API Endpoints:** Implemented lightweight `/predict` and `/health` REST routes ensuring rapid sub-second inference.
 
-#### 📈 4. Performance Analytics & Visualization
+<h4 align="center">📈 4. Performance Analytics & Visualization</h4>
+
 - **Convergence & Loss Diagnostics:** Generated epoch-by-epoch training/validation accuracy and loss curves via Matplotlib, ensuring rapid convergence and preventing overfitting.
 - **Diagnostic HTML Reports:** Automated generation of visual tables highlighting predictions by confidence thresholds, aiding cybersecurity threat analysis.
 - **Verified Benchmark Metrics:**
@@ -367,11 +354,13 @@ python app.py
 
 # 4. Open in browser: http://127.0.0.1:5000
 ```
+
 </details>
 
 ---
 
-### 💼 Employee Management RESTful API & Payroll Engine
+<h3 align="center">💼 Employee Management RESTful API & Payroll Engine</h3>
+
 > **A zero-dependency Python RESTful microservice featuring dual-layer authentication (API Key & HTTP Basic Auth), complete employee CRUD lifecycles, automated departmental payroll computations, and persistent JSON datastore storage.**
 
 [![Repository](https://img.shields.io/badge/GitHub-employee--management--api-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/employee-management-api)
@@ -379,7 +368,8 @@ python app.py
 [![Security](https://img.shields.io/badge/Security-API%20Key%20%26%20Basic%20Auth-059669?style=flat-square)]()
 [![Architecture](https://img.shields.io/badge/Architecture-Zero--Dependency%20REST-6366f1?style=flat-square)]()
 
-#### 🚀 Key Highlights & What I Built
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
 - **Zero-Dependency Native Python Server:** Architected entirely on Python's built-in standard library (`http.server`, `urllib.parse`, `json`), delivering a lightweight, high-performance RESTful microservice without third-party framework overhead.
 - **Dual-Layer Authentication Security:** Engineered request authentication supporting header-based `X-API-Key` verification and Base64-decoded HTTP Basic Authentication (`Authorization: Basic ...`) with strict 401 unauthorized rejection and security logging.
 - **Complete Employee Lifecycle CRUD Engine:** Implemented full REST endpoints under `/api/employees` for adding staff members, retrieving records by ID, querying by department and designation, in-place record updates, and deletion.
@@ -416,13 +406,10 @@ curl http://localhost:5000/api/employees \
 curl http://localhost:5000/api/salary \
   -H "X-API-Key: abcd1234"
 ```
+
 </details>
 
-
-</div>
-
-<div align="left">
-<h1>🛠️ Tech Stack & Tools (Frontend-Development)</h1>
+<h1 align="center">🛠️ Tech Stack & Tools (Frontend-Development)</h1>
 
 <table align="center">
   <tr>
@@ -483,12 +470,7 @@ curl http://localhost:5000/api/salary \
   </tr>
 </table>
 
-
-</div>
-
-<div align="left">
-  <h2>🗃️ GitHub Activity & Statistics</h2>
-</div>
+<h2 align="center">🗃️ GitHub Activity & Statistics</h2>
 
 <p align="center">
   <img 
@@ -521,9 +503,7 @@ curl http://localhost:5000/api/salary \
   />
 </p>
 
-<div align="left">
-  <h2>🤝 Connect with me</h2>
-</div>
+<h2 align="center">🤝 Connect with me</h2>
 
 <p align="center">
   <!-- Facebook Link -->
@@ -541,4 +521,3 @@ curl http://localhost:5000/api/salary \
     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCIxTT1tp06j_1ihADlZl8c4GqTQAb1l_kpWIyj4tEOQ&s=10" height="40" alt="Gmail" />
   </a>
 </p>
-
