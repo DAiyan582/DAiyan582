@@ -17,6 +17,12 @@
  <img src="BIGGIF.gif" alt="Coding Rules" style="border: 2px solid #3b82f6; border-radius: 6px; width: 100%; max-width: 180px;" />
 </p>
 
+<p align="center">
+  <a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
+
 <div align="left">
 
 _Currently coding modern user experiences and engineering electronics projects ✨_
@@ -548,6 +554,12 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 </p>
 
 <h2 align="center">🤝 Connect with me</h2>
+
+<p align="center">
+  <a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 <p align="center">
   <!-- Facebook Link -->
