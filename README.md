@@ -20,7 +20,7 @@
 <p align="center">
   ✨ <b>Explore my projects, skills &amp; UI/UX work live</b> ✨<br/><br/>
   👉 &nbsp;<a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
-    <img src="portfolio-badge.svg" width="340" alt="Live Portfolio - Visit My Website" />
+    <img src="portfolio-badge.svg" width="340" alt="Portfolio - Visit My Website" />
   </a>&nbsp; 👈
 </p>
 
