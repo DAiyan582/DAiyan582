@@ -18,9 +18,10 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  ✨ <b>Explore my projects, skills &amp; UI/UX work live</b> ✨<br/><br/>
+  👉 &nbsp;<a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-VISIT%20MY%20WEBSITE%20%E2%86%97-00C896?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=00C896" height="36" alt="Live Portfolio" />
+  </a>&nbsp; 👈
 </p>
 
 <div align="left">
@@ -556,9 +557,9 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 <h2 align="center">🤝 Connect with me</h2>
 
 <p align="center">
-  <a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
+  👉 &nbsp;<a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-VISIT%20MY%20WEBSITE%20%E2%86%97-00C896?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=00C896" height="36" alt="Live Portfolio" />
+  </a>&nbsp; 👈
 </p>
 
 <p align="center">
