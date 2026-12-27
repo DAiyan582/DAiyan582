@@ -405,9 +405,10 @@ python app.py
 
 ---
 
-<h1 align="center">🛠️ Tech Stack & Tools (Frontend-Development)</h1>
+<h1 align="center">🛠️ Tech Stack, Skills & Tools</h1>
 
 <table align="center">
+  <!-- Row 1: Frontend & Visualization -->
   <tr>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
       <img src="HTML.gif" height="40" alt="HTML5" /><br/>
@@ -422,20 +423,89 @@ python app.py
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">JavaScript</span>
     </td>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/leaflet/199900" height="40" alt="Leaflet.js" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Leaflet.js</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/chartdotjs/FF6384" height="40" alt="Chart.js" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Chart.js</span>
+    </td>
+  </tr>
+
+  <!-- Row 2: Languages, Backend & Hardware -->
+  <tr>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
       <img src="PYTHON.gif" height="40" alt="Python" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Python</span>
     </td>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuW68Gwn4-XZXOL2WMhd9bkKXRuIRjzAJ9wJ8hVk9eXw&s=10" height="40" alt="Arduino" /><br/>
+      <img src="https://cdn.simpleicons.org/c/A8B9CC" height="40" alt="C" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">C (C99)</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="40" alt="C++" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">C++</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/flask/FFFFFF" height="40" alt="Flask" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Flask</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/arduino/00979D" height="40" alt="Arduino" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Arduino</span>
     </td>
   </tr>
-  
+
+  <!-- Row 3: AI, ML & Data Science -->
   <tr>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9BMeyjqjiFnrzLzEfJlSowE96SqCZDXJGzr9grlizKw&s=10" height="40" alt="Figma" /><br/>
+      <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="40" alt="TensorFlow" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">TensorFlow</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/keras/D00000" height="40" alt="Keras" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Keras</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="40" alt="scikit-learn" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">scikit-learn</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/pandas/FFFFFF" height="40" alt="pandas" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">pandas</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="40" alt="NumPy" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">NumPy</span>
+    </td>
+  </tr>
+
+  <!-- Row 4: UI/UX & Design -->
+  <tr>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/figma/F24E1E" height="40" alt="Figma" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Figma</span>
     </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/framer/0055FF" height="40" alt="Framer" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Framer</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/sketch/F7B500" height="40" alt="Sketch" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Sketch</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/penpot/FFFFFF" height="40" alt="Penpot" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Penpot</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/miro/FFD02F" height="40" alt="Miro" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Miro</span>
+    </td>
+  </tr>
+
+  <!-- Row 5: Dev Tools, Notebooks & Deployment -->
+  <tr>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
       <img src="VSCODE.gif" height="40" alt="VS Code" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">VS Code</span>
@@ -445,26 +515,53 @@ python app.py
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Git Bash</span>
     </td>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
-      <img src="https://cdn.simpleicons.org/github/ffffff" height="40" alt="GitHub" /><br/>
+      <img src="https://cdn.simpleicons.org/github/FFFFFF" height="40" alt="GitHub" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">GitHub</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/jupyter/F37626" height="40" alt="Jupyter" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Jupyter</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/render/FFFFFF" height="40" alt="Render" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Render</span>
+    </td>
+  </tr>
+
+  <!-- Row 6: Server, Agile PM & Documentation -->
+  <tr>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/gunicorn/499848" height="40" alt="Gunicorn" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Gunicorn</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/jira/2684FF" height="40" alt="Jira" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Jira</span>
+    </td>
+    <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
+      <img src="https://cdn.simpleicons.org/confluence/2684FF" height="40" alt="Confluence" /><br/>
+      <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Confluence</span>
     </td>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
       <img src="https://cdn.simpleicons.org/overleaf/47A141" height="40" alt="Overleaf" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">Overleaf</span>
     </td>
-  </tr>
-
-  <tr>
     <td align="center" width="120" height="120" bgcolor="#0d1117" style="border: 2px solid #3b82f6; border-radius: 8px; padding: 15px;">
       <img src="https://cdn.simpleicons.org/latex/008080" height="40" alt="LaTeX" /><br/>
       <span style="color: #ffffff; font-family: sans-serif; font-size: 13px; font-weight: bold; display: block; margin-top: 12px;">LaTeX</span>
     </td>
-    <td style="border: none;"></td>
-    <td style="border: none;"></td>
-    <td style="border: none;"></td>
-    <td style="border: none;"></td>
   </tr>
 </table>
+
+<h3 align="center">🎨 Core UI/UX Design Skills</h3>
+
+<div align="left">
+
+- **Interface & Experience Design:** Wireframing · Low/High-Fidelity Prototyping · User Flows · Information Architecture
+- **Visual Craft & Systems:** Design Systems · Typography & Color Hierarchy · Micro-Interactions · Dark/Light Ergonomic Themes
+- **Accessibility & Responsiveness:** Mobile-First Responsive Layouts · Usability & Heuristic Evaluation · Component-Based UI Handoff
+
+</div>
 
 <h2 align="center">🗃️ GitHub Activity & Statistics</h2>
 
