@@ -40,18 +40,10 @@ _Still learn the Languages mentined ✨_
 
 ![](https://img.shields.io/badge/Arduino_Uno-Hardware-00979D?style=for-the-badge&logo=arduino&logoColor=cyan)
 ![](https://img.shields.io/badge/Python_3.x-Programming-3776AB?style=for-the-badge&logo=python&logoColor=yellow)
-<a href="https://www.overleaf.com/project">
-![](https://img.shields.io/badge/Overleaf-WirtingTool-47A141?style=for-the-badge&logo=Overleaf&logoColor=white)
-</a>
-<a href="https://www.overleaf.com/project">
-![](https://img.shields.io/badge/LaTeX-WirtingTool-008080?style=for-the-badge&logo=LaTeX&logoColor=white)
-</a>
-<a href="https://www.photocrowd.com/daiyan/">
-![](https://img.shields.io/badge/Photography-Picture-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
-</a>
-<a href="https://www.photocrowd.com/daiyanrahman/">
-![](https://img.shields.io/badge/Photography-Picture-1A1A1A?style=for-the-badge&logo=camera&logoColor=white)
-</a>
+<a href="https://www.overleaf.com/project"><img src="https://img.shields.io/badge/Overleaf-WirtingTool-47A141?style=for-the-badge&logo=Overleaf&logoColor=white" alt="Overleaf" /></a>
+<a href="https://www.overleaf.com/project"><img src="https://img.shields.io/badge/LaTeX-WirtingTool-008080?style=for-the-badge&logo=LaTeX&logoColor=white" alt="LaTeX" /></a>
+<a href="https://www.photocrowd.com/daiyan/"><img src="https://img.shields.io/badge/Photography-Picture-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Photography" /></a>
+<a href="https://www.photocrowd.com/daiyanrahman/"><img src="https://img.shields.io/badge/Photography-Picture-1A1A1A?style=for-the-badge&logo=camera&logoColor=white" alt="Photography" /></a>
 
 ---
 
@@ -74,19 +66,19 @@ _Still learn the Languages mentined ✨_
 
 ---
 
-<h3 align="center">💻 DSAhub – Dynamic DSA Practice & Execution Platform</h3>
+<h3 align="center"><a href="https://github.com/DAiyan582/DSA_HUB">💻 DSAhub – Dynamic DSA Practice & Execution Platform</a></h3>
 
 > **A zero-dependency, client-side algorithmic learning platform featuring 30+ interactive challenges, multi-language sandbox execution, real-time code tools, and peer community discussion.**
 
 [![Repository](https://img.shields.io/badge/GitHub-DSA__HUB-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/DSA_HUB)
-[![Type](https://img.shields.io/badge/Type-Production--Ready%20Web%20App-2563eb?style=flat-square)]()
-[![Architecture](https://img.shields.io/badge/Architecture-100%25%20Client--Side-10b981?style=flat-square)]()
-[![Code Execution](<https://img.shields.io/badge/Code%20Runner-Piston%20API%20(15+%20Langs)-f59e0b?style=flat-square>)]()
+![Type](https://img.shields.io/badge/Type-Production--Ready%20Web%20App-2563eb?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-100%25%20Client--Side-10b981?style=flat-square)
+[![Code Execution](https://img.shields.io/badge/Code%20Runner-Piston%20API%20%2815+%20Langs%29-f59e0b?style=flat-square)](https://github.com/engineer-man/piston)
 
 <h4 align="center">🚀 Key Highlights & What I Built</h4>
 
 - **Dynamic Algorithmic Question Bank:** Curated 30+ comprehensive Data Structures & Algorithms problems organized across core topics (Arrays, Strings, Trees, Dynamic Programming, Graphs) with instant multi-facet search, difficulty filters, and custom sorting.
-- **Integrated Multi-Language Code Runner:** Built an in-browser code editor and runner powered by the **Piston API**, supporting compilation and execution across 15+ programming languages with syntax highlighting, live line counting, automatic formatting, download, and snippet sharing.
+- **Integrated Multi-Language Code Runner:** Built an in-browser code editor and runner powered by the [**Piston API**](https://github.com/engineer-man/piston), supporting compilation and execution across 15+ programming languages with syntax highlighting, live line counting, automatic formatting, download, and snippet sharing.
 - **Client-Side Auth & Gamified Progress:** Developed a zero-backend authentication workflow with validation; utilizes `localStorage` for state persistence to track solved challenges, maintain daily streaks, manage problem bookmarks, and award profile badges.
 - **Collaborative Community Hub:** Integrated peer discussion boards for algorithmic time/space complexity debates, peer code reviews, and competitive leaderboard tracking.
 - **Responsive Ergonomic UI/UX:** Designed with dark/light themes, distraction-free reading mode, custom editor typography, pagination, toast notifications, and power-user keyboard shortcuts.
@@ -98,6 +90,7 @@ _Still learn the Languages mentined ✨_
 - **Storage & State:** Web Storage API (`localStorage`) for zero-server state management
 - **Execution Engine:** [Piston API](https://github.com/engineer-man/piston) for real-time sandbox code execution
 - **Design Philosophy:** Mobile-responsive, zero build dependencies, 100% portable
+
 </details>
 
 <details>
@@ -116,14 +109,14 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 
 ---
 
-<h3 align="center">🌱 EcoRoute – Green Transport Route for BD</h3>
+<h3 align="center"><a href="https://github.com/DAiyan582/Green-Transport-Route-for-BD">🌱 EcoRoute – Green Transport Route for BD</a></h3>
 
 > **An AI-based, context-aware urban route decision support system for Dhaka, Bangladesh (with a San Francisco hill-gradient benchmark), combining real-time CO₂ emission prediction, safety risk scoring, multi-objective Pareto routing, interactive Leaflet maps, and Explainable AI (XAI) recommendations.**
 
 [![Repository](https://img.shields.io/badge/GitHub-Green--Transport--Route--for--BD-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Green-Transport-Route-for-BD)
-[![CO2 Model](https://img.shields.io/badge/CO%E2%82%82%20Model%20R%C2%B2-0.9965-brightgreen?style=flat-square&logo=scikitlearn&logoColor=white)]()
-[![Stack](https://img.shields.io/badge/Backend-Flask%20%2B%20Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)]()
-[![Course](<https://img.shields.io/badge/Research-Green%20Computing%20(EEE%204261)-10b981?style=flat-square>)]()
+![CO2 Model](https://img.shields.io/badge/CO%E2%82%82%20Model%20R%C2%B2-0.9965-brightgreen?style=flat-square&logo=scikitlearn&logoColor=white)
+![Stack](https://img.shields.io/badge/Backend-Flask%20%2B%20Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)
+![Course](https://img.shields.io/badge/Research-Green%20Computing%20%28EEE%204261%29-10b981?style=flat-square)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
@@ -145,6 +138,7 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 - **Machine Learning & Data:** scikit-learn · pandas · NumPy · joblib · Jupyter Notebook
 - **Frontend & Visualization:** HTML5 · CSS3 · Vanilla JavaScript · Leaflet.js 1.9.4 · Chart.js
 - **Deployment & Tooling:** Render (`render.yaml`, `Procfile`) · Git / GitHub · VS Code
+
 </details>
 
 <details>
@@ -168,14 +162,14 @@ python server.py
 
 ---
 
-<h3 align="center">🏏 Cricket Match Simulator (C) – 50-Overs ODI Simulation Engine</h3>
+<h3 align="center"><a href="https://github.com/DAiyan582/Cricket-Game">🏏 Cricket Match Simulator (C) – 50-Overs ODI Simulation Engine</a></h3>
 
 > **A high-fidelity console-based 50-over cricket simulation engine with dynamic batting lineups, stochastic event distribution, real-time live match telemetry, and automated scorecard export.**
 
 [![Repository](https://img.shields.io/badge/GitHub-Cricket--Game-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Cricket-Game)
-[![Award](https://img.shields.io/badge/Award-A--Grade%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)]()
-[![Language](https://img.shields.io/badge/Language-C99%20Standard-A8B9CC?style=flat-square&logo=c&logoColor=white)]()
-[![Logic](https://img.shields.io/badge/Logic-Stochastic%20Probability-8b5cf6?style=flat-square)]()
+![Award](https://img.shields.io/badge/Award-A--Grade%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)
+![Language](https://img.shields.io/badge/Language-C99%20Standard-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![Logic](https://img.shields.io/badge/Logic-Stochastic%20Probability-8b5cf6?style=flat-square)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
@@ -195,6 +189,7 @@ python server.py
 - **Language:** C (C99 Standard)
 - **Core Concepts:** `struct` data modeling, dynamic pointers, file stream I/O (`stdio.h`), time-seeded randomization (`stdlib.h`, `time.h`)
 - **System Design:** Deterministic state machine, algorithmic probability weighting, modular function architecture
+
 </details>
 
 <details>
@@ -241,14 +236,14 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 
 ---
 
-<h3 align="center">🤖 Smart Agribot – IoT & Microcontroller-Based Precision Agriculture Rover</h3>
+<h3 align="center"><a href="https://github.com/DAiyan582/EEE-project">🤖 Smart Agribot – IoT & Microcontroller-Based Precision Agriculture Rover</a></h3>
 
 > **An autonomous Arduino Nano-driven agricultural field rover engineered to mechanize 4 fundamental farming operations—seed sowing, pesticide spraying, weed cutting, and field navigation—via wireless Bluetooth telemetry.**
 
 [![Repository](https://img.shields.io/badge/GitHub-EEE--Project-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/EEE-project)
-[![Award](<https://img.shields.io/badge/Award-Top%20Academic%20Project%20(EEE%202124)-ffd700?style=flat-square&logo=award&logoColor=black>)]()
-[![Hardware](https://img.shields.io/badge/Hardware-Arduino%20Nano-00979D?style=flat-square&logo=arduino&logoColor=white)]()
-[![Connectivity](https://img.shields.io/badge/Wireless-Bluetooth%20HC--05-0078D4?style=flat-square&logo=bluetooth&logoColor=white)]()
+![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28EEE%202124%29-ffd700?style=flat-square&logo=award&logoColor=black)
+![Hardware](https://img.shields.io/badge/Hardware-Arduino%20Nano-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Connectivity](https://img.shields.io/badge/Wireless-Bluetooth%20HC--05-0078D4?style=flat-square&logo=bluetooth&logoColor=white)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
@@ -271,18 +266,17 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 - **Sensors & Wireless:** HC-05 Bluetooth Module (UART Serial Communication)
 - **Power & Circuitry:** 18650 Li-ion Battery Pack, LM2596 Buck Converter, 2-Channel 5V Relay Module, Proteus CAD Simulation
 - **Firmware:** Embedded C++ (Arduino IDE)
+
 </details>
 
 <details>
 <summary>▶️ <b>Firmware Setup & Hardware Wiring</b></summary>
 
-```text
-1. Clone the repository: https://github.com/DAiyan582/EEE-project.git
-2. Open the .ino sketch in Arduino IDE.
-3. Connect Arduino Nano via USB and select 'Arduino Nano' and COM port.
-4. Verify pin configurations (L298N IN1-IN4, Servo signal, Relay IN1-IN2, HC-05 RX/TX).
+1. Clone the repository: [DAiyan582/EEE-project](https://github.com/DAiyan582/EEE-project) (`https://github.com/DAiyan582/EEE-project.git`)
+2. Open the `.ino` sketch in Arduino IDE.
+3. Connect Arduino Nano via USB and select `Arduino Nano` and COM port.
+4. Verify pin configurations (`L298N IN1-IN4`, Servo signal, `Relay IN1-IN2`, `HC-05 RX/TX`).
 5. Compile and upload firmware. Pair via mobile Bluetooth app to operate rover.
-```
 
 </details>
 
@@ -293,9 +287,9 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 > **A centralized property and rental management platform streamlining tenant onboarding, automated rent tracking, maintenance ticketing, and financial dashboards, engineered using Agile (Scrum) methodologies.**
 
 [![Documentation](https://img.shields.io/badge/Documentation-SRS%20%26%20Report-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
-[![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)]()
-[![Methodology](<https://img.shields.io/badge/Methodology-Agile%20(Scrum)-0052CC?style=flat-square&logo=jira&logoColor=white>)]()
-[![Framework](https://img.shields.io/badge/SDLC-CMMI%20%26%20IEEE%20Standard-4338ca?style=flat-square)]()
+![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)
+![Methodology](https://img.shields.io/badge/Methodology-Agile%20%28Scrum%29-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Framework](https://img.shields.io/badge/SDLC-CMMI%20%26%20IEEE%20Standard-4338ca?style=flat-square)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
@@ -317,6 +311,7 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 - **Estimation Models:** COCOMO II (Constructive Cost Model), Function Point Analysis (FPA), Wideband Delphi
 - **Management & Design Tools:** Jira, Confluence, Gantt Charting, Work Breakdown Structure (WBS)
 - **Quality & Standards:** IEEE 830 SRS Standard, CMMI Process Guidelines, RMMM Risk Planning
+
 </details>
 
 <details>
@@ -324,30 +319,28 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 
 - **Quantitative Cost & Effort Modeling:** Detailed effort (person-months) and schedule duration calculations using COCOMO II and Function Point Analysis (FPA).
 - **Proactive Risk Mitigation:** Prioritized matrix (Probability × Impact) addressing schedule slippage, scope creep, and payment gateway integration risks with mitigation strategies.
+
 </details>
 
 <details>
 <summary>▶️ <b>Project Assets & Documentation Access</b></summary>
 
-```text
-Repository & Report: https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf
-Review the complete project management report including IEEE SRS specifications,
-WBS hierarchies, COCOMO calculation spreadsheets, and system architecture blueprints.
-```
+- **Repository & Report:** [TMS_REPORT_FOR_PMG.pdf](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
+- Review the complete project management report including IEEE SRS specifications, WBS hierarchies, COCOMO calculation spreadsheets, and system architecture blueprints.
 
 </details>
 
 ---
 
-<h3 align="center">📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense</h3>
+<h3 align="center"><a href="https://github.com/DAiyan582/Computer-Security">📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense</a></h3>
 
 > **A production-ready cybersecurity solution leveraging a dual-input hybrid deep learning architecture (1D-CNN + TF-IDF) to detect SMS phishing and spam across English and Bangla datasets with 93.17% accuracy, backed by a real-time Flask web detector and automated bulk batch analysis.**
 
 [![Repository](https://img.shields.io/badge/GitHub-Computer--Security-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Computer-Security)
-[![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)]()
-[![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)]()
-[![Award](<https://img.shields.io/badge/Award-Top%20Academic%20Project%20(ML%2FDL)-ffd700?style=flat-square&logo=award&logoColor=black>)]()
-[![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)]()
+![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)
+![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)
+![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28ML%2FDL%29-ffd700?style=flat-square&logo=award&logoColor=black)
+![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
@@ -388,6 +381,7 @@ WBS hierarchies, COCOMO calculation spreadsheets, and system architecture bluepr
 - **Backend & API:** Python 3.x, Flask RESTful API
 - **Data & Visualization:** Pandas, NumPy, Matplotlib
 - **Frontend UI:** HTML5, Modern CSS3, JavaScript (Fetch API)
+
 </details>
 
 <details>
