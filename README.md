@@ -503,13 +503,14 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
   </tr>
 </table>
 
-<h3 align="center">🎨 Core UI/UX Design Skills</h3>
+<h3 align="center">🎨 UI/UX Design (Learning)</h3>
 
 <div align="left">
 
-- **Interface & Experience Design:** Wireframing · Low/High-Fidelity Prototyping · User Flows · Information Architecture
-- **Visual Craft & Systems:** Design Systems · Typography & Color Hierarchy · Micro-Interactions · Dark/Light Ergonomic Themes
-- **Accessibility & Responsiveness:** Mobile-First Responsive Layouts · Usability & Heuristic Evaluation · Component-Based UI Handoff
+- **Currently Learning:** Basic Wireframing · Simple Layouts · Color & Font Choices · User-Friendly Interfaces
+- **Tools I'm Exploring:** [Figma](https://www.figma.com/) · [Penpot](https://penpot.app/) · [Framer](https://www.framer.com/) · Responsive Web Design · Clean & Minimal UI (Light/Dark Themes)
+- **Inspiration & Learning:** Exploring design ideas on [Dribbble](https://dribbble.com/) and [Behance](https://www.behance.net/)
+- **Goal:** Improving my design sense step by step by practicing on my own web projects.
 
 </div>
 
