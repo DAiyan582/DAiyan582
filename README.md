@@ -314,13 +314,13 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 > **An autonomous Arduino Nano-driven agricultural field rover engineered to mechanize 4 fundamental farming operations—seed sowing, pesticide spraying, weed cutting, and field navigation—via wireless Bluetooth telemetry.**
 
 [![Repository](https://img.shields.io/badge/GitHub-EEE--Project-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/EEE-project)
-![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28EEE%202124%29-ffd700?style=flat-square&logo=award&logoColor=black)
+![Grade](https://img.shields.io/badge/Grade-A--Grade%20%28EEE%202124%29-ffd700?style=flat-square&logo=award&logoColor=black)
 ![Hardware](https://img.shields.io/badge/Hardware-Arduino%20Nano-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Connectivity](https://img.shields.io/badge/Wireless-Bluetooth%20HC--05-0078D4?style=flat-square&logo=bluetooth&logoColor=white)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
-- **Top-Performing Project – Electronics Laboratory (EEE 2124):** Selected as a standout hardware-software capstone across the entire batch for excellence in embedded systems architecture, circuit schematics, and multi-actuator robotics.
+- **A-Grade Project – Electronics Laboratory (EEE 2124):** Earned an **A grade** for excellence in embedded systems architecture, circuit schematics, and multi-actuator robotics.
 
 <h4 align="center">🚀 Key Highlights & What I Built</h4>
 
