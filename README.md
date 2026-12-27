@@ -109,6 +109,79 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 
 ---
 
+<h3 align="center"><a href="https://github.com/DAiyan582/Computer-Security">📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense</a></h3>
+
+> **A production-ready cybersecurity solution leveraging a dual-input hybrid deep learning architecture (1D-CNN + TF-IDF) to detect SMS phishing and spam across English and Bangla datasets with 93.17% accuracy, backed by a real-time Flask web detector and automated bulk batch analysis.**
+
+[![Repository](https://img.shields.io/badge/GitHub-Computer--Security-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Computer-Security)
+![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)
+![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)
+![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28ML%2FDL%29-ffd700?style=flat-square&logo=award&logoColor=black)
+![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)
+
+<h4 align="center">🏆 Academic Recognition</h4>
+
+- **Top Academic Project – Machine Learning & Deep Learning:** Recognized for outstanding hybrid neural network design, cross-lingual dataset curation (English + Bangla), and end-to-end production pipeline achieving **93.17% Accuracy** and **92.19% F1-Score**.
+
+<h4 align="center">🧠 1. Model Architecture & Dual-Input Engineering</h4>
+
+- **Hybrid Neural Network Architecture:** Built using TensorFlow/Keras Functional API; combines a 1D Convolutional Neural Network (CNN for extracting sequential semantic patterns and local n-gram text dependencies) with a dense TF-IDF branch (capturing global lexical frequency distributions).
+- **Dual-Branch Feature Fusion:** Merged CNN-processed sequence embeddings with dense TF-IDF vectors into a shared dense classification head, drastically minimizing false alarms on ambiguous texts.
+- **End-to-End Model Lifecycle:** Managed dataset curation, hyperparameter optimization, dropout regularization, model checkpointing, and serialization (`.h5` weights and `pickle` vectorizer binaries).
+
+<h4 align="center">📊 2. Multilingual Data Preprocessing & Pipeline</h4>
+
+- **Cross-Lingual Corpus (5,679 Messages):** Unified 6 disparate English and Bangla SMS datasets into a single balanced benchmark corpus to counter regional phishing vectors.
+- **Automated Text Sanitization:** Engineered regex cleaning pipelines to normalize Unicode characters, strip noise, handle punctuation, and sanitize language-specific scripts for both CNN tokenization and TF-IDF extraction.
+- **Sequence Padding & Tokenization:** Standardized input sequences with Keras `Tokenizer` and `pad_sequences` to ensure zero data leakage across train/validation/test splits.
+
+<h4 align="center">💻 3. Real-Time Application & Deployment</h4>
+
+- **Interactive Web Detector:** Developed a modern, responsive HTML5/JS interface connected to a Flask REST API, allowing users to input SMS text and receive instant SPAM/LEGITIMATE classifications with confidence percentages.
+- **High-Throughput Batch Processing:** Engineered Python batch processing scripts capable of evaluating bulk CSV/Excel files (150+ messages per run), generating color-coded HTML reports and exportable CSVs with summary statistics (spam rate, distribution breakdown).
+- **Low-Latency API Endpoints:** Implemented lightweight `/predict` and `/health` REST routes ensuring rapid sub-second inference.
+
+<h4 align="center">📈 4. Performance Analytics & Visualization</h4>
+
+- **Convergence & Loss Diagnostics:** Generated epoch-by-epoch training/validation accuracy and loss curves via Matplotlib, ensuring rapid convergence and preventing overfitting.
+- **Diagnostic HTML Reports:** Automated generation of visual tables highlighting predictions by confidence thresholds, aiding cybersecurity threat analysis.
+- **Verified Benchmark Metrics:**
+  - **Accuracy:** `93.17%`
+  - **F1-Score:** `92.19%`
+  - **Precision & Recall:** Balanced to prevent legitimate SMS misclassification.
+
+<details>
+<summary>🛠️ <b>Tech Stack & Libraries</b></summary>
+
+- **Deep Learning & ML:** TensorFlow 2.x, Keras (Functional API), Scikit-Learn
+- **Core Architecture:** 1D-CNN (Sequential Embeddings), TF-IDF Vectorizer (Lexical Frequencies)
+- **Backend & API:** Python 3.x, Flask RESTful API
+- **Data & Visualization:** Pandas, NumPy, Matplotlib
+- **Frontend UI:** HTML5, Modern CSS3, JavaScript (Fetch API)
+
+</details>
+
+<details>
+<summary>▶️ <b>How to Run the SMS Detector</b></summary>
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/DAiyan582/Computer-Security.git
+cd Computer-Security
+
+# 2. Install required packages
+pip install tensorflow flask scikit-learn pandas numpy matplotlib
+
+# 3. Launch the Flask web detector
+python app.py
+
+# 4. Open in browser: http://127.0.0.1:5000
+```
+
+</details>
+
+---
+
 <h3 align="center"><a href="https://github.com/DAiyan582/Green-Transport-Route-for-BD">🌱 EcoRoute – Green Transport Route for BD</a></h3>
 
 > **An AI-based, context-aware urban route decision support system for Dhaka, Bangladesh (with a San Francisco hill-gradient benchmark), combining real-time CO₂ emission prediction, safety risk scoring, multi-objective Pareto routing, interactive Leaflet maps, and Explainable AI (XAI) recommendations.**
@@ -327,79 +400,6 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 
 - **Repository & Report:** [TMS_REPORT_FOR_PMG.pdf](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
 - Review the complete project management report including IEEE SRS specifications, WBS hierarchies, COCOMO calculation spreadsheets, and system architecture blueprints.
-
-</details>
-
----
-
-<h3 align="center"><a href="https://github.com/DAiyan582/Computer-Security">📱 SMISHING Detector – Hybrid AI Model for Real-Time SMS Phishing & Spam Defense</a></h3>
-
-> **A production-ready cybersecurity solution leveraging a dual-input hybrid deep learning architecture (1D-CNN + TF-IDF) to detect SMS phishing and spam across English and Bangla datasets with 93.17% accuracy, backed by a real-time Flask web detector and automated bulk batch analysis.**
-
-[![Repository](https://img.shields.io/badge/GitHub-Computer--Security-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Computer-Security)
-![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)
-![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)
-![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28ML%2FDL%29-ffd700?style=flat-square&logo=award&logoColor=black)
-![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)
-
-<h4 align="center">🏆 Academic Recognition</h4>
-
-- **Top Academic Project – Machine Learning & Deep Learning:** Recognized for outstanding hybrid neural network design, cross-lingual dataset curation (English + Bangla), and end-to-end production pipeline achieving **93.17% Accuracy** and **92.19% F1-Score**.
-
-<h4 align="center">🧠 1. Model Architecture & Dual-Input Engineering</h4>
-
-- **Hybrid Neural Network Architecture:** Built using TensorFlow/Keras Functional API; combines a 1D Convolutional Neural Network (CNN for extracting sequential semantic patterns and local n-gram text dependencies) with a dense TF-IDF branch (capturing global lexical frequency distributions).
-- **Dual-Branch Feature Fusion:** Merged CNN-processed sequence embeddings with dense TF-IDF vectors into a shared dense classification head, drastically minimizing false alarms on ambiguous texts.
-- **End-to-End Model Lifecycle:** Managed dataset curation, hyperparameter optimization, dropout regularization, model checkpointing, and serialization (`.h5` weights and `pickle` vectorizer binaries).
-
-<h4 align="center">📊 2. Multilingual Data Preprocessing & Pipeline</h4>
-
-- **Cross-Lingual Corpus (5,679 Messages):** Unified 6 disparate English and Bangla SMS datasets into a single balanced benchmark corpus to counter regional phishing vectors.
-- **Automated Text Sanitization:** Engineered regex cleaning pipelines to normalize Unicode characters, strip noise, handle punctuation, and sanitize language-specific scripts for both CNN tokenization and TF-IDF extraction.
-- **Sequence Padding & Tokenization:** Standardized input sequences with Keras `Tokenizer` and `pad_sequences` to ensure zero data leakage across train/validation/test splits.
-
-<h4 align="center">💻 3. Real-Time Application & Deployment</h4>
-
-- **Interactive Web Detector:** Developed a modern, responsive HTML5/JS interface connected to a Flask REST API, allowing users to input SMS text and receive instant SPAM/LEGITIMATE classifications with confidence percentages.
-- **High-Throughput Batch Processing:** Engineered Python batch processing scripts capable of evaluating bulk CSV/Excel files (150+ messages per run), generating color-coded HTML reports and exportable CSVs with summary statistics (spam rate, distribution breakdown).
-- **Low-Latency API Endpoints:** Implemented lightweight `/predict` and `/health` REST routes ensuring rapid sub-second inference.
-
-<h4 align="center">📈 4. Performance Analytics & Visualization</h4>
-
-- **Convergence & Loss Diagnostics:** Generated epoch-by-epoch training/validation accuracy and loss curves via Matplotlib, ensuring rapid convergence and preventing overfitting.
-- **Diagnostic HTML Reports:** Automated generation of visual tables highlighting predictions by confidence thresholds, aiding cybersecurity threat analysis.
-- **Verified Benchmark Metrics:**
-  - **Accuracy:** `93.17%`
-  - **F1-Score:** `92.19%`
-  - **Precision & Recall:** Balanced to prevent legitimate SMS misclassification.
-
-<details>
-<summary>🛠️ <b>Tech Stack & Libraries</b></summary>
-
-- **Deep Learning & ML:** TensorFlow 2.x, Keras (Functional API), Scikit-Learn
-- **Core Architecture:** 1D-CNN (Sequential Embeddings), TF-IDF Vectorizer (Lexical Frequencies)
-- **Backend & API:** Python 3.x, Flask RESTful API
-- **Data & Visualization:** Pandas, NumPy, Matplotlib
-- **Frontend UI:** HTML5, Modern CSS3, JavaScript (Fetch API)
-
-</details>
-
-<details>
-<summary>▶️ <b>How to Run the SMS Detector</b></summary>
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/DAiyan582/Computer-Security.git
-cd Computer-Security
-
-# 2. Install required packages
-pip install tensorflow flask scikit-learn pandas numpy matplotlib
-
-# 3. Launch the Flask web detector
-python app.py
-
-# 4. Open in browser: http://127.0.0.1:5000
-```
 
 </details>
 
