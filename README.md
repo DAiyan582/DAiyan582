@@ -189,7 +189,7 @@ python app.py
 [![Repository](https://img.shields.io/badge/GitHub-Green--Transport--Route--for--BD-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Green-Transport-Route-for-BD)
 ![CO2 Model](https://img.shields.io/badge/CO%E2%82%82%20Model%20R%C2%B2-0.9965-brightgreen?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Stack](https://img.shields.io/badge/Backend-Flask%20%2B%20Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)
-![Course](https://img.shields.io/badge/Research-Green%20Computing%20%28EEE%204261%29-10b981?style=flat-square)
+[![Course](https://img.shields.io/badge/Research-Green%20Computing%20%28EEE%204261%29-10b981?style=flat-square)](https://github.com/DAiyan582/Green-Transport-Route-for-BD/tree/main/Green%20Computing/PDFs)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
