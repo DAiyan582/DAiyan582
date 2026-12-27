@@ -132,7 +132,7 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 <h4 align="center">🚀 Key Highlights & What I Built</h4>
 
 - **Multi-City Urban Road Network & Graph Engine:** Modeled weighted road graphs across **Dhaka, Bangladesh** (27 landmarks / 37 road segments including UIU Campus, Gulshan, Banani, Hatirjheel, Motijheel, Uttara, Mirpur 10, and Dhanmondi) and **San Francisco, USA** (12 landmarks / 16 segments for road-gradient benchmarking).
-- **Multi-Objective Pareto Route Optimizer:** Implemented custom Dijkstra and *k*-diverse pathfinding algorithms generating **Fastest**, **Greenest**, **Safest**, **Balanced**, and **Custom-Weighted** routes simultaneously, balancing travel time, CO₂ emissions, and predicted crash risk.
+- **Multi-Objective Pareto Route Optimizer:** Implemented custom Dijkstra and _k_-diverse pathfinding algorithms generating **Fastest**, **Greenest**, **Safest**, **Balanced**, and **Custom-Weighted** routes simultaneously, balancing travel time, CO₂ emissions, and predicted crash risk.
 - **Physics-Aware CO₂ & Powertrain Modeling:** Trained a Random Forest regressor (`CO2 Emissions_Canada.csv`, 7,385 samples, **R² = 0.9965**, **MAE = 1.89 g/km**) coupled with powertrain logic for **ICE**, **Hybrid**, and **Pure EV** vehicles, dynamically adjusted for road slope and traffic congestion.
 - **Context-Aware Safety Risk & XAI Engine:** Evaluates edge-level crash risk across road type, weather, lighting, surface condition, vehicle type, speed limit, and peak-hour traffic, paired with human-readable **Explainable AI (XAI)** route justifications.
 - **Interactive Web Dashboard & ML Lab:** Built a responsive dashboard featuring **Leaflet.js** route maps, **Chart.js** trade-off charts (Radar & Bar), AQI analytics (23,463 global samples), and an interactive **ML Sensitivity Sandbox** for speed/incline CO₂ curves.
@@ -410,56 +410,6 @@ python app.py
 </details>
 
 ---
-
-<h3 align="center">💼 Employee Management RESTful API & Payroll Engine</h3>
-
-> **A zero-dependency Python RESTful microservice featuring dual-layer authentication (API Key & HTTP Basic Auth), complete employee CRUD lifecycles, automated departmental payroll computations, and persistent JSON datastore storage.**
-
-[![Repository](https://img.shields.io/badge/GitHub-employee--management--api-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/employee-management-api)
-[![Language](https://img.shields.io/badge/Language-Python%203.x-3776AB?style=flat-square&logo=python&logoColor=white)]()
-[![Security](https://img.shields.io/badge/Security-API%20Key%20%26%20Basic%20Auth-059669?style=flat-square)]()
-[![Architecture](https://img.shields.io/badge/Architecture-Zero--Dependency%20REST-6366f1?style=flat-square)]()
-
-<h4 align="center">🚀 Key Highlights & What I Built</h4>
-
-- **Zero-Dependency Native Python Server:** Architected entirely on Python's built-in standard library (`http.server`, `urllib.parse`, `json`), delivering a lightweight, high-performance RESTful microservice without third-party framework overhead.
-- **Dual-Layer Authentication Security:** Engineered request authentication supporting header-based `X-API-Key` verification and Base64-decoded HTTP Basic Authentication (`Authorization: Basic ...`) with strict 401 unauthorized rejection and security logging.
-- **Complete Employee Lifecycle CRUD Engine:** Implemented full REST endpoints under `/api/employees` for adding staff members, retrieving records by ID, querying by department and designation, in-place record updates, and deletion.
-- **Automated Departmental Payroll Engine:** Built a dedicated business logic module (`Salary.py`) computing gross salaries, statutory tax withholdings, performance bonuses, net disbursements, and aggregate departmental wage metrics.
-- **ACID-Compliant JSON Persistence Layer:** Designed a lightweight JSON database engine (`DATABASE.json`) with safe atomic write handlers, schema validation, and exception guards to prevent data corruption.
-- **Automated cURL Testing & Verification Suite:** Validated all endpoints with comprehensive curl test scripts testing HTTP status codes (200 OK, 201 Created, 400 Bad Request, 401 Unauthorized, 404 Not Found, 500 Internal Error).
-
-<details>
-<summary>🛠️ <b>Tech Stack & Architecture</b></summary>
-
-- **Language & Runtime:** Python 3.x
-- **Core Modules:** `http.server`, `urllib.parse`, `json`, `base64`, `os`, `sys`
-- **Architecture:** Microservice RESTful API, Route Dispatcher Pattern, Stateless Request Pipeline
-- **Security & Data:** API Key Verification, HTTP Basic Auth, JSON Document Datastore
-</details>
-
-<details>
-<summary>▶️ <b>How to Run & Test with cURL</b></summary>
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/DAiyan582/employee-management-api.git
-cd employee-management-api
-
-# 2. Start the native Python API server (no external dependencies needed!)
-python SERVER.py
-# Server running at http://localhost:5000
-
-# 3. Test employee retrieval with API Key
-curl http://localhost:5000/api/employees \
-  -H "X-API-Key: abcd1234"
-
-# 4. Calculate departmental payroll
-curl http://localhost:5000/api/salary \
-  -H "X-API-Key: abcd1234"
-```
-
-</details>
 
 <h1 align="center">🛠️ Tech Stack & Tools (Frontend-Development)</h1>
 
