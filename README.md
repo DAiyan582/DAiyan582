@@ -355,56 +355,6 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 
 ---
 
-<h3 align="center">🏠 Tenant Management System (TMS) – Integrated Property & Rental Platform</h3>
-
-> **A centralized property and rental management platform streamlining tenant onboarding, automated rent tracking, maintenance ticketing, and financial dashboards, engineered using Agile (Scrum) methodologies.**
-
-[![Documentation](https://img.shields.io/badge/Documentation-SRS%20%26%20Report-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
-![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project-ffd700?style=flat-square&logo=award&logoColor=black)
-![Methodology](https://img.shields.io/badge/Methodology-Agile%20%28Scrum%29-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Framework](https://img.shields.io/badge/SDLC-CMMI%20%26%20IEEE%20Standard-4338ca?style=flat-square)
-
-<h4 align="center">🏆 Academic Recognition</h4>
-
-- **Top Academic Project – Project Management & Software Engineering:** Commended for exemplary Software Engineering planning, rigorous requirements specification (SRS), quantitative estimation models (COCOMO II, FPA), and end-to-end Risk Management.
-
-<h4 align="center">🚀 Key Highlights & What I Built</h4>
-
-- **End-to-End Tenant & Lease Lifecycle:** Engineered comprehensive workflows for digital tenant onboarding, automated background checks, electronic lease contract generation, and centralized tenant profile management.
-- **Automated Financial Tracking & Invoicing:** Designed an automated payment tracking engine featuring scheduled rent reminders, digital ledger balancing, late-fee calculation, and owner payout reporting.
-- **Maintenance Request Ticketing Pipeline:** Modeled an issue ticketing system from tenant issue submission, severity assessment, contractor assignment, and real-time status notifications to resolution sign-off.
-- **Unified Stakeholder Communication & Vault:** Outlined real-time messaging protocols, community broadcast boards, and secure cloud document archiving for legal leases and property policies.
-- **Single-Pane Management Dashboards:** Created multi-role analytical dashboards displaying real-time occupancy rates, rental collection efficiency, overdue account tracking, and net operating income.
-- **Quantitative Software Estimation & Risk Governance:** Authored full project management documentation featuring Work Breakdown Structure (WBS), Wideband Delphi consensus estimation, COCOMO II cost forecasting, Function Point Analysis (FPA), and an RMMM (Risk Mitigation, Monitoring, and Management) matrix.
-
-<details>
-<summary>🛠️ <b>Project Management & Engineering Stack</b></summary>
-
-- **Methodologies:** Agile (Scrum), Sprint Planning & Velocity Tracking, SDLC Lifecycle
-- **Estimation Models:** COCOMO II (Constructive Cost Model), Function Point Analysis (FPA), Wideband Delphi
-- **Management & Design Tools:** Jira, Confluence, Gantt Charting, Work Breakdown Structure (WBS)
-- **Quality & Standards:** IEEE 830 SRS Standard, CMMI Process Guidelines, RMMM Risk Planning
-
-</details>
-
-<details>
-<summary>📊 <b>Project Estimation & Risk Metrics</b></summary>
-
-- **Quantitative Cost & Effort Modeling:** Detailed effort (person-months) and schedule duration calculations using COCOMO II and Function Point Analysis (FPA).
-- **Proactive Risk Mitigation:** Prioritized matrix (Probability × Impact) addressing schedule slippage, scope creep, and payment gateway integration risks with mitigation strategies.
-
-</details>
-
-<details>
-<summary>▶️ <b>Project Assets & Documentation Access</b></summary>
-
-- **Repository & Report:** [TMS_REPORT_FOR_PMG.pdf](https://github.com/DAiyan582/MY-Prrvious-Projects/blob/main/TMS_REPORT_FOR_PMG.pdf)
-- Review the complete project management report including IEEE SRS specifications, WBS hierarchies, COCOMO calculation spreadsheets, and system architecture blueprints.
-
-</details>
-
----
-
 <h1 align="center">🛠️ Tech Stack, Skills & Tools</h1>
 
 <table align="center">
