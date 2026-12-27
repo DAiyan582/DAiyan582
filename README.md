@@ -17,13 +17,6 @@
  <img src="BIGGIF.gif" alt="Coding Rules" style="border: 2px solid #3b82f6; border-radius: 6px; width: 100%; max-width: 180px;" />
 </p>
 
-<p align="center">
-  ✨ <b>Explore my projects, skills &amp; UI/UX work live</b> ✨<br/><br/>
-  👉 &nbsp;<a href="https://portfolio-one-henna-0dgnj2w8ps.vercel.app/" target="_blank">
-    <img src="portfolio-badge.svg" width="340" alt="Portfolio - Visit My Website" />
-  </a>&nbsp; 👈
-</p>
-
 <div align="left">
 
 _Currently coding modern user experiences and engineering electronics projects ✨_
@@ -557,8 +550,9 @@ Taskin Ahmed           4         3      0      0    133.33     Not Out
 <h2 align="center">🤝 Connect with me</h2>
 
 <p align="center">
-  👉 &nbsp;<a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
-    <img src="portfolio-badge.svg" width="340" alt="Live Portfolio - Visit My Website" />
+  ✨ <b>Explore my projects, skills &amp; UI/UX work live</b> ✨<br/><br/>
+  👉 &nbsp;<a href="https://portfolio-one-henna-0dgnj2w8ps.vercel.app/" target="_blank">
+    <img src="portfolio-badge.svg" width="340" alt="Portfolio - Visit My Website" />
   </a>&nbsp; 👈
 </p>
 
