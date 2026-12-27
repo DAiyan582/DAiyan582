@@ -19,7 +19,7 @@
 
 <p align="center">
   ✨ <b>Explore my projects, skills &amp; UI/UX work live</b> ✨<br/><br/>
-  👉 &nbsp;<a href="https://portfolio-seven-psi-77.vercel.app/" target="_blank">
+  👉 &nbsp;<a href="https://portfolio-one-henna-0dgnj2w8ps.vercel.app/" target="_blank">
     <img src="portfolio-badge.svg" width="340" alt="Portfolio - Visit My Website" />
   </a>&nbsp; 👈
 </p>
