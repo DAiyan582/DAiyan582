@@ -116,12 +116,12 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 [![Repository](https://img.shields.io/badge/GitHub-Computer--Security-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Computer-Security)
 ![Accuracy](https://img.shields.io/badge/Accuracy-93.17%25-brightgreen?style=flat-square&logo=tensorflow&logoColor=white)
 ![F1-Score](https://img.shields.io/badge/F1--Score-92.19%25-blue?style=flat-square)
-![Award](https://img.shields.io/badge/Award-Top%20Academic%20Project%20%28ML%2FDL%29-ffd700?style=flat-square&logo=award&logoColor=black)
+![Recognition](https://img.shields.io/badge/Recognition-Faculty%20Research%20Collaboration%20Invite-ffd700?style=flat-square&logo=award&logoColor=black)
 ![Backend](https://img.shields.io/badge/API-Flask%20REST%20Service-000000?style=flat-square&logo=flask&logoColor=white)
 
 <h4 align="center">🏆 Academic Recognition</h4>
 
-- **Top Academic Project – Machine Learning & Deep Learning:** Recognized for outstanding hybrid neural network design, cross-lingual dataset curation (English + Bangla), and end-to-end production pipeline achieving **93.17% Accuracy** and **92.19% F1-Score**.
+- **Faculty Recognition & Research Collaboration Invite:** Impressed by the hybrid neural network design, cross-lingual dataset curation (English + Bangla), and end-to-end production pipeline (**93.17% Accuracy**, **92.19% F1-Score**), my course faculty invited me to collaborate with him on further research work based on this project.
 
 <h4 align="center">🧠 1. Model Architecture & Dual-Input Engineering</h4>
 
