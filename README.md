@@ -116,6 +116,58 @@ git clone https://github.com/DAiyan582/DSA_HUB.git
 
 ---
 
+<h3 align="center">🌱 EcoRoute – Green Transport Route for BD</h3>
+
+> **An AI-based, context-aware urban route decision support system for Dhaka, Bangladesh (with a San Francisco hill-gradient benchmark), combining real-time CO₂ emission prediction, safety risk scoring, multi-objective Pareto routing, interactive Leaflet maps, and Explainable AI (XAI) recommendations.**
+
+[![Repository](https://img.shields.io/badge/GitHub-Green--Transport--Route--for--BD-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/Green-Transport-Route-for-BD)
+[![CO2 Model](https://img.shields.io/badge/CO%E2%82%82%20Model%20R%C2%B2-0.9965-brightgreen?style=flat-square&logo=scikitlearn&logoColor=white)]()
+[![Stack](https://img.shields.io/badge/Backend-Flask%20%2B%20Gunicorn-000000?style=flat-square&logo=flask&logoColor=white)]()
+[![Course](<https://img.shields.io/badge/Research-Green%20Computing%20(EEE%204261)-10b981?style=flat-square>)]()
+
+<h4 align="center">🏆 Academic Recognition</h4>
+
+- **Green Computing Research Project (EEE 4261 · Group-04):** Developed at **United International University (UIU)** integrating sustainable computing principles, multi-source Bangladesh and global emissions/accident datasets, physics-aware ML modeling, and an interactive full-stack decision support platform.
+
+<h4 align="center">🚀 Key Highlights & What I Built</h4>
+
+- **Multi-City Urban Road Network & Graph Engine:** Modeled weighted road graphs across **Dhaka, Bangladesh** (27 landmarks / 37 road segments including UIU Campus, Gulshan, Banani, Hatirjheel, Motijheel, Uttara, Mirpur 10, and Dhanmondi) and **San Francisco, USA** (12 landmarks / 16 segments for road-gradient benchmarking).
+- **Multi-Objective Pareto Route Optimizer:** Implemented custom Dijkstra and *k*-diverse pathfinding algorithms generating **Fastest**, **Greenest**, **Safest**, **Balanced**, and **Custom-Weighted** routes simultaneously, balancing travel time, CO₂ emissions, and predicted crash risk.
+- **Physics-Aware CO₂ & Powertrain Modeling:** Trained a Random Forest regressor (`CO2 Emissions_Canada.csv`, 7,385 samples, **R² = 0.9965**, **MAE = 1.89 g/km**) coupled with powertrain logic for **ICE**, **Hybrid**, and **Pure EV** vehicles, dynamically adjusted for road slope and traffic congestion.
+- **Context-Aware Safety Risk & XAI Engine:** Evaluates edge-level crash risk across road type, weather, lighting, surface condition, vehicle type, speed limit, and peak-hour traffic, paired with human-readable **Explainable AI (XAI)** route justifications.
+- **Interactive Web Dashboard & ML Lab:** Built a responsive dashboard featuring **Leaflet.js** route maps, **Chart.js** trade-off charts (Radar & Bar), AQI analytics (23,463 global samples), and an interactive **ML Sensitivity Sandbox** for speed/incline CO₂ curves.
+- **Production-Ready Flask REST API:** Exposed structured endpoints (`/api/health`, `/api/cities`, `/api/plan-route`, `/api/predict/co2`, `/api/predict/safety`, `/api/models/metrics`) with `gunicorn`, `Procfile`, `render.yaml`, and one-click Windows/CLI server managers.
+
+<details>
+<summary>🛠️ <b>Tech Stack & Architecture</b></summary>
+
+- **Backend & API:** Python 3.11 · Flask · Gunicorn
+- **Machine Learning & Data:** scikit-learn · pandas · NumPy · joblib · Jupyter Notebook
+- **Frontend & Visualization:** HTML5 · CSS3 · Vanilla JavaScript · Leaflet.js 1.9.4 · Chart.js
+- **Deployment & Tooling:** Render (`render.yaml`, `Procfile`) · Git / GitHub · VS Code
+</details>
+
+<details>
+<summary>▶️ <b>How to Run Locally</b></summary>
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/DAiyan582/Green-Transport-Route-for-BD.git
+cd "Green-Transport-Route-for-BD/Green Computing/Project"
+
+# 2. Install Python dependencies (Python 3.11 recommended)
+pip install -r requirements.txt
+
+# 3. Launch the EcoRoute web application
+python server.py
+
+# 4. Open in browser: http://localhost:5000
+```
+
+</details>
+
+---
+
 <h3 align="center">🏏 Cricket Match Simulator (C) – 50-Overs ODI Simulation Engine</h3>
 
 > **A high-fidelity console-based 50-over cricket simulation engine with dynamic batting lineups, stochastic event distribution, real-time live match telemetry, and automated scorecard export.**
