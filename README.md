@@ -71,9 +71,12 @@ _Still learn the Languages mentined ✨_
 > **A zero-dependency, client-side algorithmic learning platform featuring 30+ interactive challenges, multi-language sandbox execution, real-time code tools, and peer community discussion.**
 
 [![Repository](https://img.shields.io/badge/GitHub-DSA__HUB-181717?style=flat-square&logo=github)](https://github.com/DAiyan582/DSA_HUB)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-dsa--app--ten.vercel.app-00C896?style=flat-square&logo=vercel&logoColor=white)](https://dsa-app-ten.vercel.app/)
 ![Type](https://img.shields.io/badge/Type-Production--Ready%20Web%20App-2563eb?style=flat-square)
 ![Architecture](https://img.shields.io/badge/Architecture-100%25%20Client--Side-10b981?style=flat-square)
 [![Code Execution](https://img.shields.io/badge/Code%20Runner-Piston%20API%20%2815+%20Langs%29-f59e0b?style=flat-square)](https://github.com/engineer-man/piston)
+
+🌐 **Live Demo:** [https://dsa-app-ten.vercel.app/](https://dsa-app-ten.vercel.app/)
 
 <h4 align="center">🚀 Key Highlights & What I Built</h4>
 
